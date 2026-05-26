@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "263607104791",
+    "firebase_url": "https://fasum-7b399-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "fasum-7b399",
+    "storage_bucket": "fasum-7b399.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:263607104791:android:0c6f23a59736038d25f352",
+        "android_client_info": {
+          "package_name": "com.example.fasum"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlGkQsAwdjJxhyzvBEOiF4gfB93mSegOg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
